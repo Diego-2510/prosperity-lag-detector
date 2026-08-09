@@ -2,10 +2,10 @@
 __pycache__/
 *.py[cod]
 *.egg-info/
-dist/
-build/
-.eggs/
-*.egg
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
 
 # Virtual environments
 .venv/
@@ -13,23 +13,17 @@ venv/
 env/
 .env
 
-# Jupyter
-.ipynb_checkpoints/
-*.ipynb
-
-# Data files (large CSVs – add your own if needed)
+# Raw competition data
 *.csv
 !example_data/*.csv
 
-# Output plots & reports
+# Generated reports and plots
 output/
 
-# IDE
+# Editors / OS
 .vscode/
 .idea/
 *.swp
 *.swo
-
-# OS
 .DS_Store
 Thumbs.db
